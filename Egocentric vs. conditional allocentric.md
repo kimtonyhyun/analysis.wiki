@@ -1,1 +1,0 @@
-In our training of the mice for the plus maze behavior, we have generally observed that an allocentric rule for the reward is easier for the mice to acquire, than egocentric.
